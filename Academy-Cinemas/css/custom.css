@@ -1,0 +1,203 @@
+
+/*Font Passion One from fonts.google.com*/
+@import url('https://fonts.googleapis.com/css2?family=Passion+One&display=swap');
+
+/*Font Yesteryear from fonts.google.com*/
+@import url('https://fonts.googleapis.com/css2?family=Yesteryear&display=swap');
+
+/*Creates global CSS variables that can be reused throughout the file*/
+:root {
+    --main-color: rgb(126, 133, 130);
+    --main-color-accent: rgb(237, 192, 3);
+    --main-color-transparent: rgba(126, 133, 130, 0.8);
+    --secondary-color: rgba(128, 0, 0, 0.9);
+    --accent-color: rgb(36, 36, 36);
+    --accent-text-color: rgb(255, 255, 255);
+    --main-font-family: 'Passion One', cursive;
+    --secondary-font-family: 'Yesteryear', cursive;
+}
+
+html {
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-image: url(../images/theater-curtains.jpg);
+    background-size: 100% 120%; /*100% horizontally and 120% vertically*/
+    background-attachment: fixed;
+    overflow-x: hidden; /*Removes left to right scroll bar*/
+}
+
+/*NAVBAR*/
+
+.navbar {
+    background-color: var(--secondary-color);
+    border-bottom: 5px solid rgb(98, 0, 0);
+    height: 100px;
+}
+
+/*Affects the title in the navbar Academy Cinemas*/
+.navbar-brand {
+    color: var(--main-color-accent);
+    font-family: var(--main-font-family);
+    font-size: 45px;
+    padding-left: 30px;
+}
+
+/*GENERAL STYLING*/
+
+h1, h3, p {
+    cursor: default;
+}
+
+h1 {
+    font-family: var(--main-font-family);
+    color: var(--main-color-accent);
+    text-shadow: 0 0 10px rgb(0, 0, 0);
+    text-align: center;
+    font-size: 100px;
+}
+
+h3 {
+    font-family: var(--main-font-family);
+    font-size: 50px;
+}
+
+h4 {
+    font-family: var(--secondary-font-family);
+    font-size: 25px;
+}
+
+b {
+    font-weight: 600;
+}
+
+img {
+    border-radius: 5px;
+}
+
+/*MOVIE CARDS*/
+
+.container {
+    padding: 100px;
+}
+
+.card {
+    border: 5px solid var(--main-color);
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.card-body {
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.spacer {
+    padding-top: 50px;
+}
+
+/*BUTTONS*/
+
+/*Creates the main styling for buttons that contain the Bootstrap .btn class*/
+.btn {
+    background-color: var(--main-color);
+    border-radius: 20px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    color: var(--accent-color);
+    font-family: var(--main-font-family);
+    font-size: 18px;
+}
+
+.btn:focus {
+    border-color: transparent;
+    background-color: var(--main-color);
+    color: var(--accent-text-color);
+}
+
+.btn:hover {
+    border-color: transparent;
+    background-color: var(--main-color);
+    color: var(--accent-text-color);
+}
+
+/*TICKET BUTTON*/
+
+.yellow-btn {
+    background-color: var(--main-color-accent);
+    padding: 20px;
+    border-radius: 40px;
+    font-size: 25px;
+    color: var(--accent-color);
+    width: 150px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.yellow-btn:hover,
+.yellow-btn:focus {
+    background-color: var(--main-color-accent);
+    color: var(--accent-text-color);
+}
+
+/*TICKET CARDS*/
+
+/*Specifically styles the card class within the element containing the tickets id*/
+#tickets .card {
+    padding: 40px;
+    height: 250px;
+    margin: 10px;
+}
+
+#tickets .card-title {
+    font-family: var(--main-font-family);
+    font-size: 30px;
+    text-align: center;
+}
+
+#tickets .form-select {
+    border: 3px solid var(--main-color);
+    transition: 0.5s ease-in;
+    outline: 0;
+}
+
+/*CONTACT FORM*/
+
+.form-control {
+    border: 3px solid var(--main-color);
+    transition: 1s ease;
+}
+
+/*Overrides Bootstrap's focus effect*/
+.form-control:focus {
+    color: #212529;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0px .25rem var(--main-color);
+}
+
+/*Adjusts the contact form submit button to the right side of the screen*/
+#contact-submit {
+    float: right;
+}
+
+/*FOOTER*/
+
+footer {
+    border-top: 5px solid var(--main-color);
+    background-color: rgba(0, 0, 0, 0.6);
+    margin: 0px -15px 0px -15px; /*Extends the footer beyond the webpage on the left and right sides leaving no white space*/
+}
+
+.footer-text {
+    font-family: var(--main-font-family);
+    color: var(--accent-text-color);
+    font-size: 30px;
+}
+
+/*Specifically styles the footer image separate from the other images on the page and overrides the img type selector styling*/
+.footer-img {
+    width: auto;
+    height: 130px;
+}
