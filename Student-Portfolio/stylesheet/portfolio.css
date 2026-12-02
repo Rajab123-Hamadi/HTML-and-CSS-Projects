@@ -1,0 +1,342 @@
+
+/***** GENERAL STYLING *****/
+
+/* Body */
+body {
+    margin: 0;
+    background-color: #0f172a;
+}
+
+/* Heading 1 elements */
+h1 {
+    text-transform: uppercase;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-align: center;
+    margin-top: 3%;
+    color: #0f172a;
+    letter-spacing: 2px;
+}
+
+/* Heading hover effect */
+h1:hover {
+    color: #0891b2;
+    transform: scale(1.05);
+    transition: transform 0.5s, color 0.5s;
+}
+
+/* Portfolio title */
+.white-text {
+    color: #ffffff;
+}
+
+/* Paragraph elements */
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    letter-spacing: 0.5px;
+    font-size: 17px;
+    line-height: 1.7;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #1e293b;
+}
+
+/* Paragraph hover effect */
+p:hover {
+    transition: transform 0.5s;
+    transform: scale(1.01);
+}
+
+/* Center class */
+.center {
+    text-align: center;
+}
+
+/* Center hover effect */
+.center:hover {
+    transition: transform 0.5s;
+    transform: scale(1.03);
+}
+
+/* Anchor elements */
+a {
+    color: #0891b2;
+    transition: color 0.3s;
+}
+
+/* Link hover effect */
+a:hover {
+    color: #0e7490;
+}
+
+/* Quotation elements */
+q {
+    font-style: italic;
+}
+
+/* Image elements */
+img {
+    filter: grayscale(0%);
+    border-radius: 12px;
+    max-width: 100%;
+    height: 340px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Image hover effect */
+img:hover {
+    filter: grayscale(0%);
+    transition: transform 0.5s;
+    transform: scale(1.04);
+}
+
+/* Small screen image styling */
+@media screen and (max-width: 576px) {
+    img {
+        height: 100px;
+        margin-top: 150px;
+    }
+}
+
+/* Footer styling */
+footer {
+    padding: 2%;
+    background-color: #0f172a;
+}
+
+footer p {
+    color: #ffffff;
+}
+
+footer a {
+    color: #22d3ee;
+}
+
+/***** END OF GENERAL STYLING *****/
+
+
+/***** NAVBAR STYLING *****/
+
+.Navbar {
+    overflow: hidden;
+    background-color: #0f172a;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+    animation: moveNav 2s;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Navbar animation */
+@keyframes moveNav {
+    from {
+        left: -100vw;
+    }
+    to {
+        left: 0;
+    }
+}
+
+/* Navbar links */
+.Navbar a {
+    float: left;
+    display: block;
+    color: #ffffff;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: center;
+    position: relative;
+    animation: moveNavText 2s;
+}
+
+/* Navbar text animation */
+@keyframes moveNavText {
+    from {
+        top: -100vw;
+    }
+    to {
+        top: 0;
+    }
+}
+
+/* Small screen navbar */
+@media screen and (max-width: 576px) {
+    .Navbar a {
+        width: 25%;
+        font-size: 12px;
+    }
+}
+
+/* Navbar hover effect */
+.Navbar a:hover {
+    background-color: #22d3ee;
+    color: #0f172a;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+/* Active navbar link */
+.Navbar a.active {
+    background-color: #0891b2;
+    color: white;
+}
+
+/***** END OF NAVBAR STYLING *****/
+
+
+/***** VIDEO STYLING *****/
+
+/* Background video */
+#Typing_Video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    z-index: -1;
+}
+
+/* Hide video on small screens */
+@media screen and (max-width: 576px) {
+    #Typing_Video {
+        display: none;
+    }
+}
+
+/* Text over background video */
+.Video_Text {
+    background: rgba(15, 23, 42, 0.75);
+    color: white;
+    width: 100%;
+    padding: 20px;
+    position: relative;
+    animation: moveVideoText 2s;
+}
+
+.Video_Text p {
+    color: white;
+}
+
+/* Video text animation */
+@keyframes moveVideoText {
+    from {
+        top: -100vw;
+    }
+    to {
+        top: 0;
+    }
+}
+
+/***** END OF VIDEO STYLING *****/
+
+
+/***** TABLE AND COLUMN STYLING *****/
+
+/* Universal box sizing */
+* {
+    box-sizing: border-box;
+}
+
+/* Left text column */
+.Column_1 {
+    float: left;
+    width: 50%;
+    padding: 10px;
+    padding-top: 3%;
+    height: 400px;
+    background-color: #f1f5f9;
+}
+
+/* Small screen column styling */
+@media screen and (max-width: 576px) {
+    .Column_1 {
+        overflow: auto;
+    }
+}
+
+/* Right image column */
+.Column_2 {
+    float: left;
+    width: 50%;
+    padding: 10px;
+    padding-top: 1.9%;
+    height: 400px;
+    background-color: #dbeafe;
+}
+
+/* Taller columns for contact section */
+.Column_tall {
+    padding-top: 3.5%;
+    height: 450px;
+}
+
+/* Clear floats after each row */
+.Row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/***** END OF TABLE STYLING *****/
+
+
+/***** CONTACT FORM STYLING *****/
+
+/* Contact form input fields */
+input[type=text],
+input[type=email] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Input hover effect */
+input[type=text]:hover,
+input[type=email]:hover {
+    box-shadow: 0 0 5px #0891b2;
+    border-color: #0891b2;
+}
+
+/* Submit button */
+input[type=submit] {
+    background-color: #0f172a;
+    color: white;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: all 0.3s;
+}
+
+/* Submit button hover effect */
+input[type=submit]:hover {
+    background-color: #0891b2;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Form styling */
+form {
+    border-radius: 8px;
+    background-color: #f1f5f9;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/***** END OF CONTACT FORM STYLING *****/
